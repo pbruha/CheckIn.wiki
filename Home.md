@@ -1,3 +1,6 @@
+
+<img width="1200" height="320" alt="banner" src="https://github.com/user-attachments/assets/64ee58e3-d1f8-4608-80f7-fa317bd3113d" />
+
 # CheckIn – docházka: Základy programátorské praxe
 
 ![CheckIn](img/banner.svg)
